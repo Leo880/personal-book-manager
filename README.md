@@ -1,0 +1,1 @@
+This is the personal book manager. It is basically like a diary where user can choose books and logs their favourite habits, authors.
